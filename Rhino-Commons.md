@@ -4,7 +4,7 @@ Rhino Commons is a set of classes that I found to be useful in more than one pro
 
 # What it does?
 
--   Working with threads:
+-   [Working with threads:](https://github.com/geomatics-io/rhino-commons/wiki/Rhino-Commons---Threads)
     -   Rhino Thread Pool which allows to:
         -   Cancel pending work or abort executing threads safely - WorkItem.Cancelled = true, RhinoThreadPool.Cancel(), RhinoThreadPool.CancelAll()
         -   Wait for work in the thread pool to be completed - RhinoThreadPool.WaitForAllThreadsToFinish()
