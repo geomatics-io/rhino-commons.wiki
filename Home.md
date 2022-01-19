@@ -19,7 +19,7 @@ Rhino Commons is a set of classes that I found to be useful in more than one pro
     -   PluralizingNamingStrategy - Makes it easier to get reasonable table names from the default NHibernate database generation script.
     -   A quick way to delete a lot of records with NHibernate
 
--   [With](https://web.archive.org/web/20150425023454/http://www.ayende.com/Wiki/Rhino+Commons.ashxRhino+Commons+-+With.ashx "Rhino Commons - With"):
+-   [[With]]:
     -   With.Transaction
     -   With.Caching
     -   With.PerformanceCounter
